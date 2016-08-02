@@ -266,3 +266,186 @@ Choose the aspect ratio:
 `</div>`
 
 ## Jumbotron
+
+A jumbotron is a large gray box with rounded corners and enlarged font. It is used to call attention to an area of text. It is important to put the jumbotron inside a container if you don't want it to extend off of the sides of a page.
+
+`<div class="container">`
+  `<div class="jumbotron">`
+    `<h1>Title Here</h1> `
+    `<p>Paragraph text here.</p> `
+  `</div>`
+  `<p>This is another text.</p> `
+`</div>`
+
+### Page Header
+
+Another way to set the heading of a page apart. Adds extra space and a line under the title.
+
+`<div class="page-header">`
+  `<h1>Example Page Header</h1>`
+`</div>`
+
+## Wells
+
+Adds a rounded border with a gray background color and some padding. Larger wells have more padding
+
+`<div class="well well-sm">Small Well</div>`
+`<div class="well">Basic Well</div>`
+`<div class="well well-lg">Large Well</div>`
+
+## Alerts
+
+Alerts are predefined formatting with rounded corners, colored background and text. 
+
+[http://www.w3schools.com/bootstrap/bootstrap_alerts.asp](http://www.w3schools.com/bootstrap/bootstrap_alerts.asp)
+
+## Buttons
+
+Bootstrap has 7 predefined button styles. Enter as a class for an `<a>`, `<button>`, or `<input>` element.
+
+`.btn-default` - white
+`.btn-primary` - blue
+`.btn-success` - green
+`.btn-info` - light blue
+`.btn-warning` - orange
+`.btn-danger` - red
+`.btn-link` - slate colored text
+
+### Button Sizes
+
+The following classes can define the different button sizes too:
+
+`.btn-lg`
+`.btn-md`
+`.btn-sm`
+`.btn-xs`
+
+### Block Level Buttons
+
+The button will span the width of the entire parent element.
+
+### Disabled Buttons
+
+Disable a button and put it in a non-clickable state.
+
+`<button type="button" class="btn btn-primary disabled">Disabled Primary</button>`
+
+## Button Groups
+
+You can stick buttons together into a single line. 
+
+`<div class="btn-group">`
+add buttons here
+`</div>`
+
+Vertical button bar.   `<div class="btn-group-vertical">`
+
+Justified button group: to span the entire width of the parent element. Wrap the buttons in this button class. 
+
+`<div class="btn-group btn-group-justified">`
+
+### Dropdowns
+
+To create a dropdown menu in a button:
+
+`<div class="btn-group">`
+  `<button type="button" class="btn btn-primary">Sony</button>`
+  `<button type="button" class="btn btn-primary dropdown-toggle" data-toggle="dropdown">`
+    `<span class="caret"></span>`
+  `</button>`
+  `<ul class="dropdown-menu" role="menu">`
+    `<li><a href="#">Tablet</a></li>`
+    `<li><a href="#">Smartphone</a></li>`
+  `</ul>`
+`</div>`
+
+To create a dropdown menu in grouped buttons:
+
+`<div class="btn-group">`
+  `<button type="button" class="btn btn-primary">Apple</button>`
+  `<button type="button" class="btn btn-primary">Samsung</button>`
+  `<div class="btn-group">`
+    `<button type="button" class="btn btn-primary dropdown-toggle" data-toggle="dropdown">`
+    `Sony <span class="caret"></span></button>`
+    `<ul class="dropdown-menu" role="menu">`
+      `<li><a href="#">Tablet</a></li>`
+      `<li><a href="#">Smartphone</a></li>`
+    `</ul>`
+  `</div>`
+`</div>`
+
+## Glyphicons
+
+Mini-icon like characters. 
+
+`<span class="glyphicon glyphicon-name"></span>`
+
+[Complete Glyphicon Reference List](http://www.w3schools.com/bootstrap/bootstrap_ref_comp_glyphs.asp)
+
+## Badges & Labels
+
+### Badges
+
+A small number with a grayed out circle behind it. Shows how many things are related to a particular link. Use the badge element within a span or button class to show.
+
+`<a href="#">News <span class="badge">5</span></a><br>`
+`<button type="button" class="btn btn-primary">Primary <span class="badge">7</span></button>`
+
+### Labels
+
+Call attention or provide additional information to something. Use the `.label` class and follow it by one of the six contextual classes `.label-default`, `.label-primary`, `.label-success`, `.label-info`, `.label-warning` or `.label-danger`, within a <span> element to create a label:
+
+Example
+`<h1>Example <span class="label label-default">New</span></h1>`
+
+## Progress Bar
+
+You can create a progress bar to show how far someone is through a certain set of procedures.
+
+## Pagination
+
+If you have a lot of pages, bootstrap can add page numbers to the page.
+
+Or, you can use Bootstrap to create breadcrumbs.
+
+`<ul class="breadcrumb">`
+  `<li><a href="#">Home</a></li>`
+  `<li><a href="#">Private</a></li>`
+  `<li><a href="#">Pictures</a></li>`
+  `<li class="active">Vacation</li> `
+`</ul>`
+
+## Pager
+
+Adds Next/Back buttons.
+
+`<ul class="pager">`
+  `<li><a href="#">Previous</a></li>`
+  `<li><a href="#">Next</a></li>`
+`</ul>`
+
+Aligns buttons to the outside:
+
+`<ul class="pager">`
+  `<li class="previous"><a href="#">Previous</a></li>`
+  `<li class="next"><a href="#">Next</a></li>`
+`</ul>`
+
+## Basic List Groups
+
+Bootstrap creates what looks like a simple table with items. You can add badges too.
+
+When you turn the list into hyperlinks, it highlights the entire row. 
+
+`<div class="list-group">`
+  `<a href="#" class="list-group-item">First item</a>`
+  `<a href="#" class="list-group-item">Second item</a>`
+  `<a href="#" class="list-group-item">Third item</a>`
+`</div>`
+
+To label an item as active or disabled, just add `active` or `disabled` to the class.
+
+You can also use the contextual classes to add colors and such.
+
+## Bootstrap Panels
+
