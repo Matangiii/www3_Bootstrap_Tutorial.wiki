@@ -524,7 +524,9 @@ There is a lot more here that I have chosen not to enter at this time.
 
 ## Carousel
 
-It is easy to include a sliding carousel of pictures.
+It is easy to include a sliding carousel of pictures. Just grab the code.
+
+Don't forget to add javascript though or else the slider won't function.
 
 ## Modal
 
