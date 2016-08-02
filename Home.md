@@ -449,3 +449,106 @@ You can also use the contextual classes to add colors and such.
 
 ## Bootstrap Panels
 
+A panel is a basic box with rounded corners that surrounds content.
+
+<div class="panel panel-default">
+  <div class="panel-body">A Basic Panel</div>
+</div>
+
+A panel heading can be added that will add a shaded box around the heading content. A panel footer does the same at the foot of the content.
+
+`<div class="panel panel-default">`
+  `<div class="panel-heading">Panel Heading</div>`
+  `<div class="panel-body">Panel Content</div>`
+  `<div class="panel-footer">Panel Footer</div>`
+`</div>`
+
+You can also use the contextual classes to add color to the outline and shading of a panel.
+
+## Dropdowns
+
+This is another way to create a dropdown link.
+
+## Bootstrap Collapse
+
+Creates a button that hides and shows content.
+
+`<button data-toggle="collapse" data-target="#demo">Collapsible</button>`
+
+`<div id="demo" class="collapse">`
+`Lorem ipsum dolor text....`
+`</div>`
+
+You can also create collapsible panels and lists that look more like tables.
+
+The accordion collapsible will show one section at a time.
+
+## Tabs and Pills
+
+Tabs have lines around the tabs and pills do not. There are a variety of ways to show a menu as a tab/pill. This code for the dynamic tabs seems the most useful.
+
+<ul class="nav nav-tabs">
+  <li class="active"><a data-toggle="tab" href="#home">Home</a></li>
+  <li><a data-toggle="tab" href="#menu1">Menu 1</a></li>
+  <li><a data-toggle="tab" href="#menu2">Menu 2</a></li>
+</ul>
+
+<div class="tab-content">
+  <div id="home" class="tab-pane fade in active">
+    <h3>HOME</h3>
+    <p>Some content.</p>
+  </div>
+  <div id="menu1" class="tab-pane fade">
+    <h3>Menu 1</h3>
+    <p>Some content in menu 1.</p>
+  </div>
+  <div id="menu2" class="tab-pane fade">
+    <h3>Menu 2</h3>
+    <p>Some content in menu 2.</p>
+  </div>
+</div>
+
+To use it as a pill, just change the data-toggle attribute to `data-toggle="pill"` .
+
+## NavBar
+
+Go back here for information on how to create the NavBar. This page also contains information on how to make the NavBar collapsible for smaller screens like cell phones.
+
+## Forms
+
+## Form Inputs
+
+Bootstrap supports all the HTML5 input types: text, password, datetime, datetime-local, date, month, time, week, number, email, url, search, tel, and color.
+
+There is a lot more here that I have chosen not to enter at this time.
+
+## Carousel
+
+It is easy to include a sliding carousel of pictures.
+
+## Modal
+
+The Modal plugin is a dialog box/popup window that is displayed on top of the current page:
+
+## Tooltip
+
+The Tooltip plugin is small pop-up box that appears when the user moves the mouse pointer over an element:
+
+## Popover
+
+Similar to a Tooltip, but can contain more content.
+
+## Scrollspy
+
+The Scrollspy plugin is used to automatically update links in a navigation list based on scroll position. This is what my Life Ananda website uses.
+
+## Affix
+
+Works with Scrollspy. This plugin allows an element to become affixed (locked) to an area on the page. This is often used with navigation menus or social icon buttons, to make them "stick" at a specific area while scrolling up and down the page.
+
+The plugin toggles this behavior on and off (changes the value of CSS position from static to fixed), depending on scroll position.
+
+# Bootstrap Grids
+
+Come back and review this more.
+
